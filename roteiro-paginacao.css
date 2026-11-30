@@ -1,0 +1,25 @@
+/* Meu Roteiro — leitura e visualização profissional de páginas */
+#tela-editor{scrollbar-gutter:stable}
+.cc-page-controls{width:210mm;max-width:calc(100% - 24px);margin:12px auto 2px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;background:#fffaf5;color:#544033;border:1px solid #dac4b2;border-radius:12px;padding:12px 17px;box-shadow:0 5px 20px #493a3120}
+#cc-page-status{font:600 13px/1.45 Inter,Arial,sans-serif;white-space:normal}
+#cc-toggle-preview{border:1px solid #b68e6f;border-radius:9px;background:#573e30;color:white;padding:10px 16px;cursor:pointer;font:700 12px Inter,Arial,sans-serif}
+#cc-toggle-preview:hover,#cc-toggle-preview:focus-visible{background:#876044}
+#cc-pages-preview[hidden],#editor[hidden]{display:none!important}
+#cc-pages-preview{max-width:100%;overflow-x:auto;padding:16px 24px 85px;display:flex;flex-direction:column;align-items:center;gap:30px}
+.cc-page-sheet{position:relative;flex:none;background:#fff;color:#1d1b19;box-shadow:0 12px 40px #36291a48;overflow:hidden;font-family:'Courier New',Courier,monospace}
+.cc-pg-line{position:absolute;line-height:1;white-space:pre;font-family:'Courier New',Courier,monospace;color:#24201c}
+.cc-pg-box{position:absolute;box-sizing:border-box}
+.cc-pg-rule{position:absolute;border-left:1px solid #cdbfae;width:0}
+.cc-pg-gutter-number{position:absolute;left:8mm;bottom:9mm;color:#b4a08d;font:700 10px Inter,Arial,sans-serif;letter-spacing:.07em}
+.folha-roteiro.f-publicidade,.folha-roteiro.f-documentario{display:block;width:210mm;max-width:calc(100% - 24px)}
+.folha-roteiro.f-curto{width:210mm;max-width:calc(100% - 24px)}
+@media(max-width:850px){
+ .cc-page-controls{width:calc(100% - 24px)}
+ #cc-pages-preview{align-items:flex-start;padding:16px 12px 70px}
+ .cc-page-sheet{margin:0 auto}
+ #cc-page-status{font-size:12px}
+}
+@media print{
+ .cc-page-controls{display:none!important}
+ #cc-pages-preview{display:none!important}
+}
