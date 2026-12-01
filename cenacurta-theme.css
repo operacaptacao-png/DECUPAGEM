@@ -153,3 +153,87 @@ body:has(.cc-main-nav) .btn-pill:not(.toolbar .btn-pill){font-weight:750}
 .cc-project-info{display:flex;flex-direction:column;align-items:flex-start;gap:5px;flex:1;min-width:0}
 .cc-project-info .cc-project-title{min-width:0;width:100%;flex:none;color:#3e2922!important;font-weight:750;text-overflow:ellipsis}
 .cc-type-badge{background:color-mix(in srgb,var(--roteiro-cor) 12%,white);color:var(--roteiro-cor);border-radius:5px;padding:3px 6px;text-transform:uppercase;letter-spacing:.06em;font-size:9px;font-weight:800;line-height:1.1;white-space:nowrap}
+
+
+/* Marca CENACURTA: nome unido e dimensionamento sem ultrapassar os blocos.
+   O mesmo estilo é usado nos módulos Decupagem e Meu Roteiro. */
+.cc-logo-lockup .cc-word{min-width:0;max-width:100%}
+.cc-logo-lockup .cc-word strong{
+  display:block;
+  white-space:nowrap;
+  letter-spacing:.045em;
+}
+.cc-logo-lockup .cc-word small{letter-spacing:.105em;white-space:nowrap}
+
+/* Decupagem: símbolo e nome se acomodam dentro da barra lateral. */
+.sidebar .brand{display:flex;align-items:center;gap:10px;max-width:100%;min-width:0}
+.sidebar .brand .brand-mark{width:44px;height:44px;min-width:44px;flex-shrink:0}
+.sidebar .brand>div:last-child{min-width:0;flex:1 1 auto}
+.sidebar .brand strong{
+  display:block;
+  font-size:17px;
+  letter-spacing:.045em;
+  white-space:nowrap;
+}
+.sidebar .brand span{letter-spacing:.105em}
+
+/* Meu Roteiro: seta compacta + marca contínua, sem transbordamento. */
+body:has(.cc-main-nav) .logo-container{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  width:100%;
+  min-width:0;
+}
+body:has(.cc-main-nav) .logo-container .btn-voltar-seta{
+  display:grid;
+  place-items:center;
+  width:32px;
+  height:32px;
+  flex:0 0 32px;
+  padding:0;
+  font-size:17px;
+  line-height:1;
+}
+body:has(.cc-main-nav) .logo-container .cc-side-brand{
+  display:flex;
+  flex:1 1 auto;
+  align-items:center;
+  min-width:0;
+  max-width:100%;
+  gap:7px;
+}
+body:has(.cc-main-nav) .logo-container .cc-side-brand .cc-logo-disc{
+  width:36px;
+  height:36px;
+  flex:0 0 36px;
+}
+body:has(.cc-main-nav) .logo-container .cc-side-brand .cc-word{
+  min-width:0;
+  max-width:100%;
+  flex:1 1 auto;
+}
+body:has(.cc-main-nav) .logo-container .cc-side-brand .cc-word strong{
+  font-size:15px;
+  font-weight:500;
+  letter-spacing:.025em;
+  white-space:nowrap;
+}
+body:has(.cc-main-nav) .logo-container .cc-side-brand .cc-word small{
+  font-size:8px;
+  letter-spacing:.095em;
+  white-space:nowrap;
+}
+@media(max-width:950px){
+  body:has(.cc-main-nav) .logo-container{gap:6px}
+  body:has(.cc-main-nav) .logo-container .cc-side-brand{gap:6px}
+  body:has(.cc-main-nav) .logo-container .cc-side-brand .cc-logo-disc{
+    width:33px;
+    height:33px;
+    flex-basis:33px;
+  }
+  body:has(.cc-main-nav) .logo-container .cc-side-brand .cc-word strong{
+    font-size:14px;
+    letter-spacing:.02em;
+  }
+}
