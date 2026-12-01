@@ -1,0 +1,163 @@
+/* CenaCurta — apresentação inicial da Decupagem.
+   Ajustes somente visuais. Não alteram o armazenamento local nem os botões. */
+
+.welcome{
+  position:relative;
+  isolation:isolate;
+  display:grid;
+  grid-template-columns:minmax(0,1.15fr) minmax(230px,.85fr);
+  align-items:center;
+  justify-content:center;
+  gap:clamp(22px,4vw,52px);
+  width:min(100%,1080px);
+  min-height:360px;
+  margin:10px auto 0;
+  padding:clamp(32px,4.5vw,58px);
+  border:1px solid #f4d7c8;
+  border-radius:28px;
+  background:linear-gradient(115deg,#fff9f4 0%,#ffefe5 52%,#ffe2d3 100%);
+  box-shadow:0 16px 50px #9d65401a;
+  overflow:hidden;
+}
+.welcome>div:first-child{
+  position:relative;
+  z-index:1;
+  min-width:0;
+}
+.welcome .eyebrow{
+  color:#dc5145;
+  font-size:10px;
+  letter-spacing:2.1px;
+  margin-bottom:16px;
+}
+.welcome h1{
+  font-size:clamp(39px,4.2vw,57px);
+  line-height:1.07;
+  letter-spacing:-.058em;
+  max-width:570px;
+  margin:0 0 20px;
+  font-weight:350;
+  color:#35231d;
+}
+.welcome p{
+  font-size:14px;
+  line-height:1.75;
+  max-width:455px;
+  color:#71594b;
+  margin:0;
+}
+.welcome-actions{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:27px;
+}
+.welcome-shortcuts{
+  display:flex;
+  margin:0;
+  gap:0;
+}
+.welcome .primary-btn,
+.welcome .outline-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:45px;
+  margin:0;
+  padding:12px 18px;
+  border-radius:12px;
+  font-size:12px;
+  font-weight:800;
+  white-space:nowrap;
+  box-shadow:none;
+}
+.welcome .primary-btn{box-shadow:0 7px 18px #f9343727}
+.welcome .outline-btn{background:#fffdfa;border-color:#e9cdbb}
+.welcome .welcome-art{
+  position:relative;
+  display:grid;
+  place-items:center;
+  width:100%;
+  min-width:0;
+  height:280px;
+  background:transparent;
+  border-radius:0;
+  overflow:visible;
+  z-index:0;
+}
+.welcome .welcome-art::before{
+  content:"";
+  position:absolute;
+  width:min(290px,100%);
+  aspect-ratio:1;
+  top:50%;
+  left:50%;
+  transform:translate(-50%,-50%) rotate(-12deg);
+  border-radius:45% 55% 52% 48%;
+  background:radial-gradient(circle at 40% 30%,#ffdcc9 0%,#f9c5ac 57%,#f8ba9c 100%);
+  opacity:.8;
+}
+.welcome .welcome-art::after{
+  content:"";
+  position:absolute;
+  width:60px;
+  height:60px;
+  right:5%;
+  top:2%;
+  border:1px solid #efab8b;
+  border-radius:50%;
+  opacity:.6;
+}
+.welcome .art-sheet{
+  position:relative;
+  z-index:1;
+  width:195px;
+  height:218px;
+  padding:17px;
+  gap:10px;
+  background:#fffefd;
+  border:1px solid #ffebe1;
+  border-radius:14px;
+  box-shadow:0 24px 46px #8b503c29,0 3px 8px #8b503c10;
+  transform:rotate(-7deg);
+}
+.welcome .art-bar{
+  background:#e9d3c0;
+  height:10px;
+}
+.welcome .art-frame{
+  background:#b88970;
+  height:93px;
+}
+@media(max-width:1050px){
+  .welcome{
+    grid-template-columns:minmax(0,1fr) minmax(210px,.7fr);
+    gap:20px;
+    min-height:340px;
+    padding:36px;
+  }
+  .welcome h1{font-size:clamp(35px,4.3vw,49px)}
+  .welcome .welcome-art{display:grid;height:260px}
+}
+@media(max-width:760px){
+  .welcome{
+    display:block;
+    width:100%;
+    min-height:0;
+    margin:0 auto;
+    padding:32px 27px;
+    border-radius:22px;
+  }
+  .welcome .welcome-art{display:none!important}
+  .welcome h1{font-size:clamp(34px,8vw,47px)}
+  .welcome p{max-width:100%}
+  .welcome-actions{margin-top:22px}
+}
+@media(max-width:430px){
+  .welcome{padding:29px 22px}
+  .welcome-actions{align-items:stretch;flex-direction:column}
+  .welcome-shortcuts{width:100%}
+  .welcome .primary-btn,
+  .welcome .outline-btn{width:100%}
+}
