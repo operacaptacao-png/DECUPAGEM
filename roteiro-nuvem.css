@@ -1,0 +1,14 @@
+.cc-cloud-panel{background:#624f42;border:1px solid #927764;border-radius:13px;padding:13px;margin-top:14px;color:#fff2e5;font:12px/1.5 Inter,Arial,sans-serif}
+.cc-cloud-panel strong{font-size:13px}
+.cc-cloud-panel p{margin:6px 0 10px;color:#eedbc7}
+.cc-cloud-actions{display:flex;flex-wrap:wrap;gap:6px}
+.cc-cloud-actions button{border:1px solid #c8a98d;background:#f5dfc5;color:#493528;border-radius:7px;padding:7px 9px;cursor:pointer;font:600 11px Inter,Arial,sans-serif}
+.cc-cloud-actions button:hover{background:#fff5e9}
+.cc-cloud-actions button[hidden]{display:none}
+.cc-cloud-dialog{border:1px solid #d4bfa7;border-radius:18px;padding:24px;max-width:450px;width:calc(100% - 24px);background:#fffaf3;color:#493528;font:14px/1.5 Inter,Arial,sans-serif;box-shadow:0 15px 60px #221d1780}
+.cc-cloud-dialog::backdrop{background:#18120dc0}
+.cc-cloud-dialog h3{margin:0 0 8px;font-size:19px}
+.cc-cloud-dialog textarea{width:100%;box-sizing:border-box;overflow-wrap:anywhere;resize:none;border-radius:9px;border:1px solid #c7ac90;background:white;color:#382a22;padding:11px;font:13px/1.5 monospace}
+.cc-cloud-dialog-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.cc-cloud-dialog-actions button{padding:9px 11px;background:#a57552;color:white;border:0;border-radius:8px;cursor:pointer;font-weight:700}
+.cc-cloud-dialog-actions button:last-child{background:#e5d4c1;color:#493528}
